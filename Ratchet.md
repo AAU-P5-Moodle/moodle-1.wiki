@@ -18,18 +18,10 @@ Ratchet uses __SplObjectStorage__ for storing connections, the __SplObjectStorag
 
 Ratchet's __MessageComponentInterface__ requires an implementation for onClose(), onError(), onOpen(), and onMessage(). 
 
-#### onClose()
+*onClose()* handles the closing of a connection whenever a client requests to close their connection.
 
-__onClose()__ handles the closing of a connection whenever a client requests to close their connection.
+*onError()* handles any error that may occur with the connection, like losing the connection, abruptly changing pages without closing, and so on. This also closes the connection.
 
-#### onError()
+*onOpen()* handles the initial connections and seperates teachers and students based on the information send in the initial request. __onOpen()__ also starts the process of opening a room for a quiz.
 
-__onError()__ handles any error that may occur with the connection, like losing the connection, abruptly changing pages without closing, and so on. This also closes the connection.
-
-#### onOpen()
-
-__onOpen()__ handles the initial connections and seperates teachers and students based on the information send in the initial request. __onOpen()__ also starts the process of opening a room for a quiz.
-
-#### onMessage()
-
-__onMessage()__ handles any request/message that comes after a student/teacher have made their initial connection. This will handle teachers request for starting a quiz, skipping to the next question, and closing a quiz. It also handles request by the students such as answering a question.
+*onMessage()* handles any request/message that comes after a student/teacher have made their initial connection. This will handle teachers request for starting a quiz, skipping to the next question, and closing a quiz. It also handles request by the students such as answering a question.
