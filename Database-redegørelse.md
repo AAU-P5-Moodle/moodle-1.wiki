@@ -1,34 +1,28 @@
 
 ![image](https://github.com/user-attachments/assets/d6ba04c3-a57a-4911-977c-9b86dbef8492)
 
-Course er et standard moodle table
+Course is a standard moodle table
 
-Contains (course-livequiz) er relationship table’et mellem Course og Livequiz
-Relationen er many-to-one, med ‘one’ værende kurset. Da et kursus kan have samtlige livequiz’, men en livequiz kan kun være tilknyttet et kursus
+Contains (course-livequiz) is the relationship table between Course and Livequiz The relationship is many-to-one, with 'one' being the course. Since a course can have all livequiz', but a livequiz can only be associated with one course
 
-Livequiz har følgende parametre: id, name, course, intro, introformat, timecreated, timemodified
+Livequiz has the following parameters: id, name, course, intro, introformat, timecreated, timemodified
 
-Created by (livequiz-lecturer) er relationship mellem lecturer og livequiz, og er many-to-one, da en lecturer godt kan oprette samtlige livequiz’, men en livequiz kan kun være oprettet af en lecturer
+Created by (livequiz-lecturer) is the relationship between lecturer and livequiz, and is many-to-one, as a lecturer can create all livequiz', but a livequiz can only be created by a lecturer
 
-Lecturer refererer til den user der laver en quiz/question. I praksis bruges der en standard moodle-table ved navn “mdl_user”.
+Lecturer refers to the user who creates a quiz/question. In practice, a standard moodle table named “mdl_user” is used.
 
-Question er spørgsmålene der tilhører en quiz. De har parametrene: id, title, description, timelimit og explanation. Explanation giver mulighed for at give en forklaring til hele spørgsmålet, hvis man hellere vil det end at give forklaringer til hver svarmulighed. 
+Question are the questions that belong to a quiz. They have the parameters: id, title, description, timelimit and explanation. Explanation allows you to provide an explanation for the entire question, if you prefer, rather than providing explanations for each answer option.
 
-Consists of (livequiz-question) relationship mellem question og livequiz, og er many to one, da en livequiz kan have mange spørgsmål, men et spørgsmål kan kun være tilknyttet en livequiz.
-I tilfælde af ‘genbrugte’ spørgsmål, vil der blot blive brugt duplicates
+Consists of (livequiz-question) relationship between question and livequiz, and is many to one, as a live quiz can have many questions, but a question can only be associated with one live quiz. In case of 'reused' questions, only duplicates will be used
 
-Created by (question-lecturer) relationship mellem question og lecturer. Dette er many-to-one, da en lecturer kan oprette samtlige spørgsmål, men et spørgsmål kan kun være oprettet af en lecturer
+Created by (question-lecturer) relationship between question and lecturer. This is many-to-one, as a lecturer can create all questions, but a question can only be created by one lecturer
 
+Participates (livequiz-students) relationship between live quizzes and students. This is many-to-many, as students can participate in all live quizzes, and live quizzes can have many students
 
-Participates (livequiz-students) relationship mellem livequiz og students. Dette er many-to-many, da students kan deltage i samtlige live quiz', og live quiz' kan have mange students
+Students are students from the default moodle table “mdl_user”.
 
-Students er studerende fra det standard moodle-table “mdl_user”.
+Chooses is a relationship between: students, answers or participates Here each answer a student makes will be stored, with the corresponding participationid, to distinguish between students' answers and their participation (to recognize one quiz run from another)
 
-Chooses er et relationship imellem: students, answers or participates
-Her vil hvert svar en student foretager sig blive opbevaret, med det tilhørende participationid, for at kunne skelne mellem students’ svar, og deres participation (til for at kunne kende et quiz run fra et andet)
+Answer is the answer options for a question. It has the parameters: id, correct, explanation and description. Explanation can be used to provide explanations for each option.
 
-Answer er svarmuligheder til et spørgsmål. Den har parametrene: id, correct, explanation og description. Explanation kan bruges til at give forklaringer til hver mulighed.
-
-Contains (question-answer) relationship mellem answer og qeustion. Dette relationship er many to one, da et question kan have samtlige svar, men et svar kan kun være tilknyttet et question
-
-
+Contains (question-answer) relationship between answer and question. This relationship is many to one, as a question can have all answers, but an answer can only be associated with one question
