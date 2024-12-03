@@ -2,5 +2,7 @@
 
 ## Table of Content
 
-1. [Database](Database)
-2. [Ratchet](ratchet)
+1. [User stories](User Stories)
+2. [Database](Database)
+3. [Ratchet](ratchet)
+
