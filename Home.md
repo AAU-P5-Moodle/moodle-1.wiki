@@ -8,4 +8,4 @@ AAU-P5-Moodle is a 5th Semester mega-project at Aalborg University(AAU).
 2. [Database](Database)
 3. [Ratchet](ratchet)
 4. [Ci‐Pipeline](Ci‐Pipeline)
-
+5. [nix and nix shell](nix-and-nix‐shell)
