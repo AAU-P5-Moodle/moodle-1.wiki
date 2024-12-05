@@ -9,11 +9,12 @@ Recording software:
 
 # Tasks:
 - Create a geography livequiz
-- Create a question about Denmark's capitol.
+- Create a question about Denmark's capitol. Set the correct answer to Aarhus.
 - Create a question another question about what countries are in Europe, make it multiple choice.
-- Edit said question.
+- Edit your first question. Set the correct answer to Copenhagen.
 - Delete a question.
 - create another question about geography
+- Delete the whole livequiz
 
 - Create a new geography livequiz 
 - Import questions from the first quiz.
