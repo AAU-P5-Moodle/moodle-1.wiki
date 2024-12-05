@@ -4,15 +4,20 @@
 . link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Database[Database]
 . link:./subitem2[PHPUnit]
 . link:./subitem2[Behat]
-. link:./subitem2[Nix and Nix-Shell]
-. link:./subitem2[CI-pipeline]
-. link:./subitem2[Ratchet]
+. link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Nix-and-nix%E2%80%90shell[Nix and Nix-Shell]
+. link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ci%E2%80%90Pipeline[CI-pipeline]
+. link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ratchet[Ratchet]
 ====
 .Project Structure
 [%collapsible]
 ====
 . link:./subitem3[Subitem 3]
 . link:./subitem4[Subitem 4]
+====
+.User Stories
+[%collapsible]
+====
+. link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/User-Stories[User Stories]
 ====
 .UI Sketches
 [%collapsible]
