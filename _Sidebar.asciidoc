@@ -1,8 +1,12 @@
 .Techstack
 [%collapsible]
 ====
-. link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Database[Subitem 1]
-. link:./subitem2[Subitem 2]
+. link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Database[Database]
+. link:./subitem2[PHPUnit]
+. link:./subitem2[Behat]
+. link:./subitem2[Nix and Nix-Shell]
+. link:./subitem2[CI-pipeline]
+. link:./subitem2[Ratchet]
 ====
 .Project Structure
 [%collapsible]
