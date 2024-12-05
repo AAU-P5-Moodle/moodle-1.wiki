@@ -1,1 +1,1 @@
-[[Datapage|[WikiPage](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Database)]]
+- [[[Datapage|[WikiPage](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Database)]]](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Database)
