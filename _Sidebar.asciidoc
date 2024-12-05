@@ -13,13 +13,10 @@
 ====
 . link:./subitem3[(missing)]
 ====
-.User Stories
+.Usability
 [%collapsible]
 ====
 . link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/User-Stories[User Stories]
-====
-.UI Sketches
-[%collapsible]
-====
-. link:./subitem4[(missing)]
+. link:./subitem4[UI sketches(missing)]
+. link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Usability-Test-05-12-2024[Usability Test]
 ====
