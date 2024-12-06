@@ -16,7 +16,13 @@
 .Project Structure
 [%collapsible]
 ====
-. link:./subitem[missing]
+. link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Project-Structure-Overview[Structure Overview]
+. link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Pages-in-the-project[Pages in the Project]
+. link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Database-Structure[Database Structure]
+. link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Mustache-Templates[Mustache Templates]
+. link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Webservice[Webservice]
+. link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Tests[Tests]
+. link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Structure-FAQ[Structure FAQ]
 ====
 .Usability
 [%collapsible]
