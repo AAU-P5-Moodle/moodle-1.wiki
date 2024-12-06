@@ -26,6 +26,6 @@
 - [User Stories](https://github.com/AAU-P5-Moodle/moodle-1/wiki/User-Stories)
 - [UI Sketches](https://github.com/AAU-P5-Moodle/moodle-1/wiki/UI-Sketches)
   - [Individual Quiz Runner](https://github.com/AAU-P5-Moodle/moodle-1/wiki/UI-Sketches#sketches-for-individual-quiz-runnersee-picture-below)
-//    - [Intermediate Layer](https://github.com/AAU-P5-Moodle/moodle-1/wiki/UI-Sketches#sketches-for-individual-quiz-runnersee-picture-below)
-//    - [Check Answer](https://github.com/AAU-P5-Moodle/moodle-1/wiki/UI-Sketches#check-answer)
+  <!-- - [Intermediate Layer](https://github.com/AAU-P5-Moodle/moodle-1/wiki/UI-Sketches#sketches-for-individual-quiz-runnersee-picture-below) -->
+  <!-- - [Check Answer](https://github.com/AAU-P5-Moodle/moodle-1/wiki/UI-Sketches#check-answer) -->
 - [Usability Test](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Usability-Test)
