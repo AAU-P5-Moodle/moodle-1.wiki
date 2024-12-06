@@ -2,7 +2,7 @@
 <details>
 <summary>Show</summary>
 
-- [Database](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Database)
+- [Database](Database)
 - [PHPUnit Locally](https://github.com/AAU-P5-Moodle/moodle-1/wiki/PHPUnit-Locally)
 - [Behat Locally](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Behat-Locally)
 - [Nix and Nix-Shell](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Nix-and-nix%E2%80%90shell)
