@@ -4,7 +4,7 @@
 - [Behat Locally](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Behat-Locally)
 - [nix and nix shell](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Nix-and-nix‐shell)
 - [CI‐Pipeline](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ci‐Pipeline)
-  - [PHP Codesniffer](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ci‐Pipeline#php-codesniffer)
+  - [PHP Codesniffer](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ci%E2%80%90Pipeline#php_codesniffer)
   - [Behat](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ci%E2%80%90Pipeline#behat)
   - [PHPUnit](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ci%E2%80%90Pipeline#phpunit)
 - [Ratchet](ratchet)
