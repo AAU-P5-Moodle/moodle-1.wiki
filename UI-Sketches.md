@@ -11,4 +11,8 @@ This is the page the student is routed to after clicking the activity on the Moo
 Here the student can click a button to join the LiveQuiz for a live session, or the student can take the LiveQuiz individually.
 Additionally, the student can see previous attempts at the LiveQuiz and see the results of those attempts by clicking them.
 
+### Check Answer
+The Check Answer button was a feature that was discussed which would allow a student to submit the answer to a single question, and thus get feedback on only that question, before submitting the whole quiz.
+This was not implemented in the code!
+
 ![image](https://github.com/user-attachments/assets/1f2a8170-ce19-4bd7-bbba-41d16fb31232)
