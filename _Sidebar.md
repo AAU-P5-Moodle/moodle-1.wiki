@@ -5,7 +5,7 @@
 - [nix and nix shell](nix-and-nix‐shell)
 - [Ci‐Pipeline](Ci‐Pipeline)
   - [PHP Codesniffer](PHP_Codesniffer)
-  - [Behat](Behat)
+  - [Behat](CI-Pipeline#Behat)
   - [PHPUnit](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ci%E2%80%90Pipeline#phpunit)
 - [Ratchet](ratchet)
   - [Location](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ratchet#location)
