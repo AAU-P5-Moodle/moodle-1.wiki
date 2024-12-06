@@ -6,6 +6,9 @@
 . link:./subitem2[Behat(missing)]
 . link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Nix-and-nix%E2%80%90shell[Nix and Nix-Shell]
 . link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ci%E2%80%90Pipeline[CI-pipeline]
+  * link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ci%E2%80%90Pipeline#php_codesniffer[PHP Codesniffer]
+  * link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ci%E2%80%90Pipeline#behat[Behat]
+  * link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ci%E2%80%90Pipeline#phpunit[PHPUnit]
 . link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ratchet[Ratchet]
 ====
 .Project Structure
@@ -22,8 +25,8 @@
 // If further indentation is needed one can do like next line:
 //    - link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/UI-Sketches#sketches-for-individual-quiz-runnersee-picture-below[Individual Quiz Runner]
 // Another possibility is:
-// .link:
-//   ..link:
-//     ..link:      
+// . link:
+//   .. link:
+//     .. link:      
 . link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Usability-Test-05-12-2024[Usability Test]
 ====
