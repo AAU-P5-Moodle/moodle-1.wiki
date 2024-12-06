@@ -2,12 +2,12 @@
 - [Database](Database)
 - [PHPUnit Locally](PHPUnit-Locally)
 - [Behat Locally](Behat-Locally)
-- [Nix and Nix-Shell](Nix-and-nix%E2%80%90shell)
-- [CI-pipeline](Ci%E2%80%90Pipeline)
+- [nix and nix shell](nix-and-nix‐shell)
+- [Ci‐Pipeline](Ci‐Pipeline)
   - [PHP Codesniffer](PHP_Codesniffer)
   - [Behat](Behat)
   - [PHPUnit](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ci%E2%80%90Pipeline#phpunit)
-- [Ratchet](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ratchet)
+- [Ratchet](ratchet)
   - [Location](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ratchet#location)
   - [Design](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ratchet#design)
 ---
@@ -29,3 +29,22 @@
     - [Intermediate Layer](https://github.com/AAU-P5-Moodle/moodle-1/wiki/UI-Sketches#sketches-for-individual-quiz-runnersee-picture-below)
     - [Check Answer](https://github.com/AAU-P5-Moodle/moodle-1/wiki/UI-Sketches#check-answer)
 - [Usability Test](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Usability-Test)
+
+1. 
+2. 
+3. 
+4. 
+5. 
+6. 
+### Project Structure
+1. [Structure Overview](Structure-Overview)
+2. [Pages in the Project](Pages-in-the-Project)
+3. [Database Structure](Database-Structure)
+4. [Mustache Templates](Mustache-Templates)
+5. [Webservice](Webservice)
+6. [Tests](Tests)
+7. [Structure FAQ](Structure-FAQ)
+### Usability
+1. [User Stories](User-Stories)
+2. [UI Sketches](UI-Sketches)
+3. [Usability Test](Usability-Test)
