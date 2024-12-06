@@ -1,40 +1,48 @@
-.Techstack
-[%collapsible]
-====
-. link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Database[Database]
-. link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/PHPUnit-Locally[PHPUnit Locally]
-. link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Behat-Locally[Behat Locally]
-. link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Nix-and-nix%E2%80%90shell[Nix and Nix-Shell]
-. link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ci%E2%80%90Pipeline[CI-pipeline]
-  * link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ci%E2%80%90Pipeline#php_codesniffer[PHP Codesniffer]
-  * link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ci%E2%80%90Pipeline#behat[Behat]
-  * link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ci%E2%80%90Pipeline#phpunit[PHPUnit]
-. link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ratchet[Ratchet]
-  * link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ratchet#location[Location]
-  * link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ratchet#design[Design]
-====
-.Project Structure
-[%collapsible]
-====
-. link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Project-Structure-Overview[Structure Overview]
-. link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Pages-in-the-project[Pages in the Project]
-. link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Database-Structure[Database Structure]
-. link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Mustache-Templates[Mustache Templates]
-. link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Webservice[Webservice]
-. link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Tests[Tests]
-. link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Structure-FAQ[Structure FAQ]
-====
-.Usability
-[%collapsible]
-====
-. link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/User-Stories[User Stories]
-. link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/UI-Sketches[UI Sketches]
-  * link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/UI-Sketches#sketches-for-individual-quiz-runnersee-picture-below[Individual Quiz Runner]
-// If further indentation is needed one can do like next line:
-//    - link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/UI-Sketches#sketches-for-individual-quiz-runnersee-picture-below[Individual Quiz Runner]
-// Another possibility is:
-// . link:
-//   .. link:
-//     .. link:      
-. link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Usability-Test[Usability Test]
-====
+### Techstack
+<details>
+<summary>Show</summary>
+
+- [Database](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Database)
+- [PHPUnit Locally](https://github.com/AAU-P5-Moodle/moodle-1/wiki/PHPUnit-Locally)
+- [Behat Locally](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Behat-Locally)
+- [Nix and Nix-Shell](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Nix-and-nix%E2%80%90shell)
+- [CI-pipeline](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ci%E2%80%90Pipeline)
+  - [PHP Codesniffer](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ci%E2%80%90Pipeline#php_codesniffer)
+  - [Behat](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ci%E2%80%90Pipeline#behat)
+  - [PHPUnit](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ci%E2%80%90Pipeline#phpunit)
+- [Ratchet](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ratchet)
+  - [Location](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ratchet#location)
+  - [Design](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ratchet#design)
+
+</details>
+
+---
+
+### Project Structure
+<details>
+<summary>Show</summary>
+
+- [Structure Overview](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Project-Structure-Overview)
+- [Pages in the Project](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Pages-in-the-project)
+- [Database Structure](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Database-Structure)
+- [Mustache Templates](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Mustache-Templates)
+- [Webservice](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Webservice)
+- [Tests](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Tests)
+- [Structure FAQ](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Structure-FAQ)
+
+</details>
+
+---
+
+### Usability
+<details>
+<summary>Show</summary>
+
+- [User Stories](https://github.com/AAU-P5-Moodle/moodle-1/wiki/User-Stories)
+- [UI Sketches](https://github.com/AAU-P5-Moodle/moodle-1/wiki/UI-Sketches)
+  - [Individual Quiz Runner](https://github.com/AAU-P5-Moodle/moodle-1/wiki/UI-Sketches#sketches-for-individual-quiz-runnersee-picture-below)
+    - [Intermediate Layer](https://github.com/AAU-P5-Moodle/moodle-1/wiki/UI-Sketches#sketches-for-individual-quiz-runnersee-picture-below)
+    - [Check Answer](https://github.com/AAU-P5-Moodle/moodle-1/wiki/UI-Sketches#check-answer)
+- [Usability Test](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Usability-Test)
+
+</details>
