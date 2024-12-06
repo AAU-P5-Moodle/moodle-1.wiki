@@ -2,8 +2,8 @@
 [%collapsible]
 ====
 . link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Database[Database]
-. link:./subitem2[PHPUnit(missing)]
-. link:./subitem2[Behat(missing)]
+. link:./subitem2[PHPUnit Locally(missing)]
+. link:./subitem2[Behat Locally(missing)]
 . link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Nix-and-nix%E2%80%90shell[Nix and Nix-Shell]
 . link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ci%E2%80%90Pipeline[CI-pipeline]
   * link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ci%E2%80%90Pipeline#php_codesniffer[PHP Codesniffer]
