@@ -7,7 +7,7 @@ AAU-P5-Moodle is a 5th Semester mega-project at Aalborg University(AAU).
 1. [Database](Database)
 2. [PHPUnit Locally](PHPUnit-Locally)
 3. [Behat Locally](Behat-Locally)
-4. [nix and nix shell](nix-and-nix‐shell)
+4. [Nix and Nix shell](nix-and-nix‐shell)
 5. [Ci‐Pipeline](Ci‐Pipeline)
 6. [Ratchet](ratchet)
 ### Project Structure
