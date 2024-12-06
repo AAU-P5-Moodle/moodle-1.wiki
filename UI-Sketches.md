@@ -2,6 +2,7 @@
 
 ## Sketches for Individual quiz runner
 These sketches refer to the part of the LiveQuiz where a student can take a LiveQuiz by themselves, similar to the original quiz activity in Moodle. 
+
 The sketches are made to look similar to the Moodle quiz activity as this is already tried and tested, while the UI will be similar to student who are used to taking quizzes in Moodle. 
 Being similar to Moodle's quiz activity it also will be better for studying for exams as they are using Moodle's quiz in exams at the time of writing.
 
