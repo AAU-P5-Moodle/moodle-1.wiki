@@ -36,5 +36,5 @@
 // . link:
 //   .. link:
 //     .. link:      
-. link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Usability-Test-05-12-2024[Usability Test]
+. link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Usability-Test[Usability Test]
 ====
