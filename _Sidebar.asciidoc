@@ -18,6 +18,6 @@
 ====
 . link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/User-Stories[User Stories]
 . link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/UI-Sketches[UI Sketches]
-  * link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/UI-Sketches#Sketches for Individual quiz runner(see picture below)[Individual Quiz Runner]
+  * link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/UI-Sketches#sketches-for-individual-quiz-runnersee-picture-below[Individual Quiz Runner]
 . link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Usability-Test-05-12-2024[Usability Test]
 ====
