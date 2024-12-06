@@ -11,7 +11,7 @@
 .Project Structure
 [%collapsible]
 ====
-. link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/UI%E2%80%90Sketches[(missing)]
+. link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/UI%E2%80%90Sketches[UI Sketches]
 ====
 .Usability
 [%collapsible]
