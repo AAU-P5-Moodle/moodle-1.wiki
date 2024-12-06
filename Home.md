@@ -19,4 +19,4 @@ AAU-P5-Moodle is a 5th Semester mega-project at Aalborg University(AAU).
 13. [Structure FAQ](Structure-FAQ)
 14. [User Stories](User-Stories)
 15. [UI Sketches](UI-Sketches)
-16. [Usability Test](Usability Test)
+16. [Usability Test](Usability-Test)
