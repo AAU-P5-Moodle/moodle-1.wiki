@@ -10,6 +10,8 @@
   * link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ci%E2%80%90Pipeline#behat[Behat]
   * link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ci%E2%80%90Pipeline#phpunit[PHPUnit]
 . link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ratchet[Ratchet]
+  * link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ratchet#location[Location]
+  * link:https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ratchet#design[Design]
 ====
 .Project Structure
 [%collapsible]
