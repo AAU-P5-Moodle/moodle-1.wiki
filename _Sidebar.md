@@ -12,7 +12,7 @@
   - [Design](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ratchet#design)
 ---
 
-### Project Structure
+### LiveQuiz Plugin Structure
 - [Plugin Overview](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Plugin-Overview#plugin-overview)
 - [Pages in the Project](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Pages-in-the-project)
 - [Database Structure](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Database-Structure)
