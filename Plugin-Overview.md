@@ -56,11 +56,7 @@ This file is reponsible for preparing a data object to pass to the templates in 
 
 ### index_page_teacher.php (In output folder)
 
-A student is shown two things when he has entered the LiveQuiz plugin:
-* The index page, where other templates are rendered (defined in index_page.mustache)
-* A button to take the livequiz (defined in take_quiz_button.mustache) 
-* A list of his previous participations (defined in participations_section.mustache)
-
-This file is reponsible for preparing a data object to pass to the templates in order render them. This data object is based on the LiveQuiz instance queried from the database. All .php files in the output folder have the same responsibillity: Prepare data for a template.
+A teacher can see the following UI elements from the index page:
+* 
 
 ### Moodle Specific files
