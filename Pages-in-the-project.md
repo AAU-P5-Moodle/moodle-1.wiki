@@ -26,6 +26,8 @@ A teacher can see / trigger the following UI elements from the index page:
 * A menu for editing questions in a quiz (**question_menu_popup.mustache**)
 ![image](https://github.com/user-attachments/assets/03190083-70fc-4b9d-8cc2-c3c890734845)
 * A menu for importing questions from other quizzes (**import_questions_list.mustache**)
+![image](https://github.com/user-attachments/assets/c8f47ae3-fa84-4a3b-8b43-03449f4c095e)
+
 
 
 
