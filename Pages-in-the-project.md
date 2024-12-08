@@ -14,6 +14,9 @@ A student is shown two things when he has entered the LiveQuiz plugin:
 * A button to take the livequiz (**take_quiz_button.mustache**)
 * A list of his previous participations (**participations_section.mustache**)
 
+![image](https://github.com/user-attachments/assets/a2592853-133d-4cd9-8e85-9589720f1e79)
+(YES... This page did not receive any styling :( )
+
 This file is reponsible for preparing a data object to pass to the templates in order render them. This data object is based on the LiveQuiz instance queried from the database. All .php files in the output folder have the same responsibillity: Prepare data for a template.
 
 ### index_page_teacher.php (output folder)
