@@ -20,10 +20,14 @@ This file is reponsible for preparing a data object to pass to the templates in 
 
 A teacher can see / trigger the following UI elements from the index page:
 * The main quiz editing page where you can trigger, adding questions and importing questions. Contains all other templates (defined in **quiz_editor_page.mustache**)
+* A list of questions which are already contained in the quiz, together with start editing and deletion of question buttons (**saved_questions_list.mustache**)
+![image](https://github.com/user-attachments/assets/d2c26d63-2bd4-49bc-86ef-3135eb6f541d)
 * A menu for adding questions to a quiz (**question_menu_popup.mustache**)
 * A menu for editing questions in a quiz (**question_menu_popup.mustache**)
-* A list of questions which are already contained in the quiz, together with start editing and deletion of question buttons (**saved_questions_list.mustache**)
+![image](https://github.com/user-attachments/assets/03190083-70fc-4b9d-8cc2-c3c890734845)
 * A menu for importing questions from other quizzes (**import_questions_list.mustache**)
+
+
 
 ### attempt.php
 Before a teacher or student is able to take the quiz, they are routed through attempt.php. This file is responsible for creating two session variables:
