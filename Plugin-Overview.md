@@ -34,3 +34,31 @@ This is an overview of the most important folders and files in the LiveQuiz acti
 ```
 
 ### Moodle Specific files
+Some files are mandatory as per the Moodle documentation. We will try to explain in a human way what some of these files do, as some parts of the Moodle documentation are lacking in information. The rest of the docs should be fine to read
+
+**mod_form.php**
+
+This file is used when adding/editing a module in a course. It contains the elements that will be displayed on the form responsible for creating/installing an instance of the LiveQuiz module. Everything except from name are the standard Activity module elements in Moodle. The page looks like this:
+
+![image](https://github.com/user-attachments/assets/70fa18c8-d1d8-4688-8c12-8e5909a8d8b2)
+
+**view.php**
+
+The "entrypoint" for the plugin. The first .php file the user interacts with. Moodle passes a course module ID to the file, which can be used to fetch all remaining data for the activity instance.
+
+**db/access.php**
+
+Defines what roles in moodle are allowed to view the LiveQuiz. We allow all user roles to view the livequiz activity. It also defines at what context level you can add the activity. In this case we allow to use the activitiy in a course context
+
+**lib.php**
+
+Defines what happens when you create, update or delete a livequiz activity. **MUST HAVE** the functions:
+* `livequiz_add_instance()` - Responsible for creating a new record in the livequiz table in db and adding the corresponding course module id in Moodle of the LiveQuiz
+* `livequiz_update_instance` - Called when updating the LiveQuiz
+* `livequiz_delete_instance` - Should be called when deleting activity. **DOES NOT WORK!**. If you want to see if a quiz is deleted, you have to look in the mdl_course_modules table, with the course module id of the LiveQuiz and see if the column `deletioninprogress` has been set to 1
+
+
+
+
+
+
