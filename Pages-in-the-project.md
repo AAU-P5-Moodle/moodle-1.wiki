@@ -36,12 +36,14 @@ Before a teacher or student is able to take the quiz, they are routed through at
 * `$_SESSION['completed']` - Set to 1 when the student completes the quiz. Used to block the student from going back to answering the quiz after he has submitted it.
 * `$_SESSION['quiz_answers']` - Stores the answers while answering the quiz. After the student submits the quiz, `$_SESSION['quiz_answers']` is read and stored in the database for future use when showing results
 
-### take_quiz_page.php (output folder)
+### take_livequiz_page.php (output folder)
 This file provides the following UI elements with data:
 * A main page containing all other templates (**take_livequiz_page.mustache**)
-* A section displayin the current question and the answer options you can select (**question_section.mustache**)
+* A section displaying the current question and the answer options you can select (**question_section.mustache**)
 * A section where you can go to the next or previous question (**side_bar_section.mustache**)
 * A button allowing you to submit the quiz (**nav_bar_section.mustache**
+![image](https://github.com/user-attachments/assets/dfeffb40-a878-42a0-b296-cc4ebd4b5bb9)
+
 
 ### results.php
 Fetches the relevant quiz and participation data, either the latest participation or a specific one based on the provided index. It then sets up the page URL, title, and heading, and renders the results_page.php wich displays:
