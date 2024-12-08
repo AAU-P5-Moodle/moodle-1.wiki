@@ -50,3 +50,5 @@ Fetches the relevant quiz and participation data, either the latest participatio
 * All the questions in the LiveQuiz with the answers the students has provided (**results_page.mustache** and **question_section.mustache**)
 * Correct answers are marked with green, incorrect with red, and unanswered correct answers with yellow
 * A way to return to the LiveQuiz index page
+
+![image](https://github.com/user-attachments/assets/eff40eea-0077-4e36-b576-8ef017e99a1f)
