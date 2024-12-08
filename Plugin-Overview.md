@@ -7,28 +7,31 @@ In this overview, we will outline the files that are unique to the LiveQuiz plug
 ```bash
 ./livequiz
 ├── amd
-│   ├── build
-│   └── src
-├── attempt.php
+│   ├── build            # Contains linted, minified, and packaged JavaScript/CSS files from the src folder, ready to be served by Moodle. (MDL)
+│   └── src              # Contains JavaScript used in Mustache templates to enable dynamic content display.  (MDL)
+│       ...
+│       └── repository.js # Contains functions that interact with external .php backend functions, essentially serving as our API.   (MDL)
+├── attempt.php           # Handles quiz attempts, responsible for setting up the session, and querying quiz data from DB to use in templates
 ├── classes
-│   ├── external
-│   ├── models
-│   ├── output
-│   ├── repositories
-│   └── services
-├── db
-├── lang
-├── lib.php
-├── mod_form.php
-├── results.php
-├── settings.php
-├── style.css
-├── templates
-├── tests
-│   ├── behat
-│   └── phpunit
-├── version.php
-└── view.php
+│   ├── external         # Includes classes for defining web services. The functions we call when interacting with the backend from repository.js  (MDL)
+│   ├── models           # Contains classes that define data models we use in the backend
+│   ├── output           # Handles rendering and generating output for templates and UI elements.
+│   ├── repositories     # Manages data retrieval and operations for the different model classes
+│   └── services         # Provides reusable services for querying db. 
+├── db                   # Contains database schema files  (MDL)
+├── lang                 # Stores language files to support multi-language functionality in the plugin.  (MDL)
+├── lib.php              # Contains the functions for creating, updating and deleting(DOES NOT WORK) an activity  (MDL)
+├── mod_form.php         # Defines the settings form for configuring the activity within a Moodle course.   (MDL)
+├── results.php          # Handles the display of quiz results for users or instructors.
+├── settings.php         # Defines site-wide settings for the plugin in the Moodle administration interface.  (MDL)
+├── style.css            # Defines custom styles for the LiveQuiz plugin.
+├── templates            # Contains Mustache template files used for rendering HTML output.
+├── tests                
+│   ├── behat            # Stores Behat test cases for the UI
+│   │   └── behat_mod_livequiz.php # Defines custom functions used for UI tests.
+│   └── phpunit          # Contains PHPUnit test cases for unit testing the plugin's PHP code.
+├── version.php          # Specifies the plugin's version   (MDL)
+└── view.php             # Displays the main interface for users interacting with the LiveQuiz activity. The "entrypoint" for the plugin  (MDL)
 ```
 
 
