@@ -13,7 +13,7 @@
 ---
 
 ### Project Structure
-- [Structure Overview](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Project-Structure-Overview)
+- [Plugin Overview](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Project-Structure-Overview)
 - [Pages in the Project](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Pages-in-the-project)
 - [Database Structure](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Database-Structure)
 - [Mustache Templates](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Mustache-Templates)
