@@ -38,7 +38,20 @@ Just go to the root of your moodle repository and run `nix-shell` and it will au
 - How do I reset the database? Exit nix-shell by writing `exit`, then delete the mariadb_data folder and run `nix-shell` again.
 - I can't open adminer (localhost:8080) what do I do? It is likely that you already have MariaDB running on this port, so you need to make sure it is disabled, and then re-run `nix-shell`
 - How do I use behat? Run `beit`. This will set up and run behat test for you. Be aware that the first run might take a while. Doesn't work on macOS
-- How do I use grunt? Make sure you have a working config.php file (make sure PHPUnit and CodeSniffer can properly run). Then you can run `gruntit`, This will install, configure, and run grunt on our project to minify the JavaScript files.
+- How do I use grunt? Make sure you have a working config.php file (make sure PHPUnit and CodeSniffer can properly run). Then you can run `gruntit`, This will install, configure, and run grunt on our project to minify the JavaScript files. `gruntit` is currently available only in the websocket-branch, but it can easily be added to the default.nix file in the main branch. To do so, add `nodejs_20` to the pkgs.mkShell buildInputs. Add the following script to the shellHook:
+```bash
+gruntit(){
+      CURRENT_PATH="$(pwd)"
+      cd $MOODLE_ROOT
+      npm install
+      cd mod/livequiz
+      npx grunt stylelint
+      npx grunt js
+      cd $CURRENT_PATH
+}
+```
+Then `gruntit` can run as described above.
+
 ### WSL2
 - My performance is bad, how do I fix it? Make sure you have WSL2 set up properly, and that you are running the moodle repository from within a WSL folder. (see windows special instructions above)
 
