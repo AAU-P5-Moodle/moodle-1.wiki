@@ -45,7 +45,7 @@ This file provides the following UI elements with data:
 * A main page containing all other templates (**take_livequiz_page.mustache**)
 * A section displaying the current question and the answer options you can select (**question_section.mustache**)
 * A section where you can go to the next or previous question (**side_bar_section.mustache**)
-* A button allowing you to submit the quiz (**nav_bar_section.mustache**
+* A button allowing you to submit the quiz (**nav_bar_section.mustache**)
 ![image](https://github.com/user-attachments/assets/dfeffb40-a878-42a0-b296-cc4ebd4b5bb9)
 
 
