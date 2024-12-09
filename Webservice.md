@@ -1,10 +1,10 @@
-# Webservice - Connecting Javascript with PHP
-The webservices are what specifies what functions the Javascript can call within PHP.
-[Link to Doole's documentations of services](https://moodledev.io/docs/4.5/apis/subsystems/external/writing-a-service)
+# Service - Connecting Javascript with PHP
+The services are what specify what functions the Javascript can call within PHP.<br>
+[Link to Moodle's documentation of services](https://moodledev.io/docs/4.5/apis/subsystems/external/writing-a-service)
 
 
 ## The 4 necessary files
-When creating a webservice to allow Javascript to call a function in PHP 4 files are necessary to create/edit.<br>
+When creating a service to allow Javascript to call a function in PHP 4 files are necessary to create/edit.<br>
 These files are:
 - **db/services.php (edit)**
 - **classes/external/name_of_class.php (create)**
@@ -26,9 +26,45 @@ In this file there is a list of functions that is defined, here is an example of
 We only need to edit the classname and the description. Here it is important that the classname links to the correct class in the external folder.
 
 ## classes/external/name_of_class.php
-
+This is the class that will be called when calling from the Javascript.<br>
+This class **must** have three methods: execute, execute_parameters, and execute_returns.
 ### execute
-### execute parameters
+This is the method that will be called from the Javascript, this is where the logic should be placed. (One can make other methods within the class to call)<br>
+Here is an example of a execute method, that also calls a private static function of the class:
+```bash
+public static function execute(array $questiondata, int $lecturerid, int $quizid): array {
+        self::validate_parameters(self::execute_parameters(), [
+            'question' => $questiondata,
+            'lecturerid' => $lecturerid,
+            'quizid' => $quizid,
+        ]);
+        $services = livequiz_services::get_singleton_service_instance();
+        $livequiz = $services->get_livequiz_instance($quizid);// Get livequiz object and add the new question to it.
+        $questionid = $questiondata['id'];
+        if ($questionid === 0) {// The question is new.
+            $livequiz->add_question(self::new_question($questiondata));
+        } else if ($questionid > 0) {// The question is already in the database.
+            // Get the question from the livequiz and set new attributes.
+            $question = $livequiz->get_question_by_id($questionid);
+            self::set_question_attributes($question, $questiondata);
+        }
+
+        try {
+            $livequiz = $services->submit_quiz($livequiz, $lecturerid);// Submit the livequiz to the database.
+            $templatelivequiz = $livequiz->prepare_for_template();
+            $templatequestions = $templatelivequiz->questions;
+            return $templatequestions;
+        } catch (dml_exception $dmle) {
+            debugging('Error inserting livequiz into database: ' . $dmle->getMessage());
+            throw $dmle;
+        }
+    }
+```
+
+
+```bash
+```
+### execute_parameters
 ### execute_returns
 
 
