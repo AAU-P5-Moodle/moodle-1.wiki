@@ -26,10 +26,10 @@ In this file there is a list of functions that is defined, here is an example of
 We only need to edit the classname and the description. Here it is important that the classname links to the correct class in the external folder.
 
 ## classes/external/name_of_class.php
-This is the class that will be called when calling from the Javascript.<br>
+This is the class that will be called when calling from the JavaScript.<br>
 This class **must** have three methods: execute, execute_parameters, and execute_returns.
 ### execute
-This is the method that will be called from the Javascript, this is where the logic should be placed. (One can make other methods within the class to call)<br>
+This is the method that will be called from the JavaScript, this is where the logic should be placed. (One can make other methods within the class to call)<br>
 Here is an example of the execute method of the save_question class, that also calls a private static function of the class:
 ```bash
 public static function execute(array $questiondata, int $lecturerid, int $quizid): array {
@@ -101,7 +101,7 @@ public static function execute_returns(): external_multiple_structure {
 ```
 
 ## amd/src/repository.js
-The repository.js file is where the Javascript defines the PHP functions that can be called.<br>
+The repository.js file is where the JavaScript defines the PHP functions that can be called.<br>
 Here is an example of a function definition:
 ```bash
 export const saveQuestion = (question, lecturerid, quizid) => fetchMany([
@@ -120,7 +120,7 @@ Thus the only thing to edit is the method name and the corresponding arguments.
 
 ## amd/src/JS_file_that_calls_php_function.js
 This is the file that will call the function in PHP, it is important to import the function from repository.js.<br>
-Once the function is imported it can be called like any other asynchronous function in Javascript.<br>
+Once the function is imported it can be called like any other asynchronous function in JavaScript.<br>
 Here is an example of the save_question service being called:
 ```bash
  saveQuestion(savedQuestion, lecturerId, quizId).then((questions) => {
