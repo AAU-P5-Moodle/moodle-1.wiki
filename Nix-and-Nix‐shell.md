@@ -21,7 +21,14 @@ To properly install nix, you need to go to this website, https://nixos.org/downl
 
 ## Understanding nix-shell Basics
 - How to use nix-shell
-Just go to the root of your moodle repository and run `nix-shell` and it will automatically set up the environment + the database for you.
+Just go to the root of your moodle repository and run `nix-shell` and it will automatically set up the environment + the database for you. Then please run Create_Config to automatically create a working moodle config (please don't create one yourself). Then you can go to 127.0.0.1:8000 to view moodle and 127.0.0.1:8080 for adminer (a database administration tool)
+
+## Common commands
+Create_Config - automatically creates a moodle config with all the needed extra features such as tests.
+Sniffit -runs code sniffer
+Fixit -  normally run after sniffit to automatically fix all automatically fixable errors.
+Runit - to automatically run all unit tests.
+Beit - runs all the behat tests.
 
 
 ## Troubleshooting
