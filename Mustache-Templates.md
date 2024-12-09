@@ -6,7 +6,7 @@ Mustache templates are smart as they allow you to write HTML as normal, but you 
 
 To understand syntax in Mustache read: [Moodle's documentation for templates](https://moodledev.io/docs/5.0/guides/templates) it gives good examples.
 
-## Syntax quick reference:
+## Most used in the project:
 **Include from context:**
 ```bash
 {{examplevariable}}
