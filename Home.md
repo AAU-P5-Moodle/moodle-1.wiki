@@ -5,9 +5,9 @@ AAU-P5-Moodle is a 5th Semester mega-project at Aalborg University(AAU).
 ## Table of Content
 ### Tech stack
 0. [How to run the repository](nix-and-nix‐shell)
-1. [Database](Database)
-5. [Ci‐Pipeline](Ci‐Pipeline)
-6. [Ratchet](ratchet)
+1. [Everything Database](Database)
+5. [How does the Ci‐Pipeline work](Ci‐Pipeline)
+6. [Ratchet (for websockets)](ratchet)
 7. [Moodle Readme](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Moodle-Readme)
 8. [Tech Stack versions](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Required-versions)
 
