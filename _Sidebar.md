@@ -11,6 +11,7 @@
   - [Location](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ratchet#location)
   - [Design](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ratchet#design)
 - [Moodle Readme](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Moodle-Readme)
+- [Tech Stack Versions](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Required-versions)
 ---
 
 ### LiveQuiz Plugin Structure
