@@ -22,9 +22,11 @@ To understand syntax in Mustache read: [Moodle's documentation for templates](ht
 {{/hasdata}}
 ```
 **Show if variable not set**
-{{^hasgrade}}
+```
+{{^hasdata}}
     "some HTML that is shown if variable is not set"
-{{/hasgrade}}
+{{/hasdata}}
+```
 **Iterate over list:**
 ```bash
 {{#listdata}} 
