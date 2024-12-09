@@ -1,5 +1,7 @@
 # Webservice - Connecting Javascript with PHP
 The webservices are what specifies what functions the Javascript can call within PHP.
+[Link to Doole's documentations of services](https://moodledev.io/docs/4.5/apis/subsystems/external/writing-a-service)
+
 
 ## The 4 necessary files
 When creating a webservice to allow Javascript to call a function in PHP 4 files are necessary to create/edit.<br>
@@ -9,7 +11,7 @@ These files are:
 - **amd/src/repository.js (edit)**
 - **amd/src/JS_file_that_calls_php_function.js (create/edit)**
 
-### db/services.php
+## db/services.php
 The services.php file is the file that defines what functions that the PHP should allow to be called by the Javascript.<br>
 In this file there is a list of functions that is defined, here is an example of a function:
 ```bash
@@ -23,10 +25,14 @@ In this file there is a list of functions that is defined, here is an example of
 ```
 We only need to edit the classname and the description. Here it is important that the classname links to the correct class in the external folder.
 
-### classes/external/name_of_class.php
-#### testser
+## classes/external/name_of_class.php
 
-### amd/src/repository.js
+### execute
+### execute parameters
+### execute_returns
+
+
+## amd/src/repository.js
 The repository.js file is where the Javascript defines the PHP functions that can be called.<br>
 Here is an example of a function definition:
 ```bash
@@ -44,7 +50,7 @@ export const saveQuestion = (question, lecturerid, quizid) => fetchMany([
 It is important that the methodname is correct, such that it will consist of the module name in this case mod_livequiz_ and the name of the class in this case save_question.<br>
 Thus the only thing to edit is the method name and the corresponding arguments.
 
-### amd/src/JS_file_that_calls_php_function.js
+## amd/src/JS_file_that_calls_php_function.js
 This is the file that will call the function in PHP, it is important to import the function from repository.js.<br>
 Once the function is imported it can be called like any other asynchronous function in Javascript, here an example:
 ```bash
