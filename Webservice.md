@@ -23,4 +23,28 @@ In this file there is a list of functions that is defined, here is an example of
 ```
 We only need to edit the classname and the description. Here it is important that the classname links to the correct class in the external folder.
 
+### classes/external/name_of_class.php
+
+
+### amd/src/repository.js
+The repository.js file is where the Javascript defines the PHP functions that can be called.<br>
+Here is an example of a function definition:
+```bash
+export const submitQuiz = async(quizid, studentid, resultsurl) => fetchMany([
+    {
+        methodname: 'mod_livequiz_submit_quiz',
+        args: {
+            quizid,
+            studentid,
+            resultsurl
+        },
+    }
+])[0];
+```
+It is important that the methodname is correct, such that it will consist of the module name in this case mod_livequiz_ and the name of the class in this case submit_quiz.<br>
+Thus the only thing to edit is the method name and the corresponding arguments.
+
+### amd/src/JS_file_that_calls_php_function.js
+
+
 
