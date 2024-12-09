@@ -18,7 +18,7 @@ A student is shown two things when he has entered the LiveQuiz plugin:
 
 (YES... This page did not receive any styling :( )
 
-This file is reponsible for preparing a data object to pass to the templates in order render them. This data object is based on the LiveQuiz instance queried from the database. All .php files in the output folder have the same responsibillity: Prepare data for a template.
+This file is reponsible for preparing a data object to pass to the templates in order to render them. This data object is based on the LiveQuiz instance queried from the database. All .php files in the output folder have the same responsibillity: Prepare data for a template.
 
 ### index_page_teacher.php (output folder)
 
