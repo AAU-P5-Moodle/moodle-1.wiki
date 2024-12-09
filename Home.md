@@ -5,7 +5,7 @@ AAU-P5-Moodle is a 5th Semester mega-project at Aalborg University(AAU).
 ## Table of Content
 ### Tech stack
 0. [How to run the repository](nix-and-nix‐shell)
-1. [Everything Database](Database)
+
 2. [How does the Ci‐Pipeline work](Ci‐Pipeline)
 3. [Ratchet (for websockets)](ratchet)
 
@@ -21,7 +21,7 @@ AAU-P5-Moodle is a 5th Semester mega-project at Aalborg University(AAU).
 ### LiveQuiz Plugin Structure
 1. [Plugin Overview](Plugin-Overview)
 2. [Pages in the Project](Pages-in-the-Project)
-3. [Database Structure](Database-Structure)
+3. [Database Structure](Database)
 4. [Mustache Templates](Mustache-Templates)
 5. [Webservice](Webservice)
 6. [Tests](Tests)
