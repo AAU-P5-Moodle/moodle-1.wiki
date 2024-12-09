@@ -10,7 +10,7 @@
 - [Ratchet](ratchet)
   - [Location](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ratchet#location)
   - [Design](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Ratchet#design)
-- [Moodle ReadMe](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Moodle-Readme)
+- [Moodle Readme](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Moodle-Readme)
 ---
 
 ### LiveQuiz Plugin Structure
