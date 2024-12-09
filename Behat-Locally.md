@@ -10,7 +10,7 @@ https://gist.github.com/danpoltawski/8036489
 - Guiden opdateres, når det virker på andre styresystemer og i andre browsere.
 Før du prøver at følge guiden skal du sikre dig, at du befinder dig på en stabil branch, der ikke har nogen database eller lignende problemer
 
-# ## Opsætning på Windows:
+# Opsætning på Windows:
 Først skal du clone repository moodle-browser-config 
 - Åben din cmd
 - Naviger til en lokalisation du kan finde igen og hvor du vil clone et repository til
