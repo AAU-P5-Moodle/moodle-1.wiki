@@ -24,7 +24,7 @@ In this file there is a list of functions that is defined, here is an example of
 We only need to edit the classname and the description. Here it is important that the classname links to the correct class in the external folder.
 
 ### classes/external/name_of_class.php
-
+#### testser
 
 ### amd/src/repository.js
 The repository.js file is where the Javascript defines the PHP functions that can be called.<br>
