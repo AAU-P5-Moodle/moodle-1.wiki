@@ -21,3 +21,6 @@ In this file there is a list of functions that is defined, here is an example of
         'services'    => [MOODLE_OFFICIAL_MOBILE_SERVICE],
     ],
 ```
+We only need to edit the classname and the description. Here it is important that the classname links to the correct class in the external folder.
+
+
