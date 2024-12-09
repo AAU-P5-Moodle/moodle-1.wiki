@@ -1,10 +1,10 @@
 # Service - Connecting Javascript with PHP
-The services are what specify what functions the Javascript can call within PHP.<br>
+The services are what specify what functions the JavaScript can call within PHP.<br>
 [Link to Moodle's documentation of services](https://moodledev.io/docs/4.5/apis/subsystems/external/writing-a-service)
 
 
 ## The 4 necessary files
-When creating a service to allow Javascript to call a function in PHP 4 files are necessary to create/edit.<br>
+When creating a service to allow JavaScript to call a function in PHP 4 files are necessary to create/edit.<br>
 These files are:
 - **db/services.php (edit)**
 - **classes/external/name_of_class.php (create)**
