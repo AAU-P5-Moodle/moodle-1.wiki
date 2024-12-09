@@ -6,7 +6,7 @@ Mustache templates are smart as they allow you to write HTML as normal, but you 
 
 ### [Mustaches own documentation](https://mustache.github.io/)
 
-## Most used in the project:
+## Most used syntax in the project:
 **Include from context:**
 ```bash
 {{examplevariable}}
