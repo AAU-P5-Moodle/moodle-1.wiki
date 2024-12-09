@@ -9,9 +9,10 @@ AAU-P5-Moodle is a 5th Semester mega-project at Aalborg University(AAU).
 5. [How does the Ci‐Pipeline work](Ci‐Pipeline)
 6. [Ratchet (for websockets)](ratchet)
 7. [Moodle Readme](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Moodle-Readme)
-8. [Tech Stack versions](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Required-versions)
+
 
 #### windows only techstack (not recommended unless you refuse to use WSL)
+8. [Tech Stack versions](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Required-versions)
 2. [PHPUnit Locally](PHPUnit-Locally)
 3. [Behat Locally](Behat-Locally)
 
