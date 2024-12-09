@@ -7,23 +7,38 @@ Mustache templates are smart as they allow you to write HTML as normal, but you 
 To understand syntax in Mustache read: [Moodle's documentation for templates](https://moodledev.io/docs/5.0/guides/templates) it gives good examples.
 
 ## Syntax quick reference:
-Include from context: 
+**Include from context:**
 ```bash
 {{examplevariable}}
 ```
-Include from context: without HTML escaping:
+**Include from context: without HTML escaping:**
 ```bash
 {{{examplevariable}}}
 ```
-Show if has data: 
+**Show if variable set:**
 ```bash
 {{#hasdata}} 
     "some HTML shown if variable is set"
 {{/hasdata}}
 ```
-Iterate over list:
+**Show if variable not set**
+{{^hasgrade}}
+    "some HTML that is shown if variable is not set"
+{{/hasgrade}}
+**Iterate over list:**
 ```bash
 {{#listdata}} 
     "some HTML shown for every list item"
 {{/listdata}}
 ```
+**Commenting:**
+```bash
+{{! This is a comment and will not be present in the rendered result. }}
+```
+**Including Javescript:**
+```bash
+{{#js}}
+    require(['mod_livequiz/create_question'], (module) => module.init({{quizid}}, {{lecturerid}}, "{{{url}}}" ));
+{{/js}}
+```
+
