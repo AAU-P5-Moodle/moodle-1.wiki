@@ -73,10 +73,12 @@ Headless browsers:
 
 
 før:
+![image](https://github.com/user-attachments/assets/74ed7001-bc17-4c63-9208-f04554f23d0b)
 
 
 
 efter:
+![image](https://github.com/user-attachments/assets/5f03ec66-7136-43b1-b857-b6f67279a3d2)
 
 
 
@@ -135,6 +137,7 @@ export PATH=$PATH:/Applications/Firefox.app/Contents/MacOS
 - **Notice!** You also have to add the path to all of the browsers you will be using
 - These can be found in the /Applications directory
 - If you want to access the files behind an application in finder hold control and left-click on the application. This will open up a menu where you can select “Show Package Contents”
+![image](https://github.com/user-attachments/assets/3f7ea885-f46a-42bf-9d71-36bfdb9344e0)
 
 **NOTE(LINUX)**: On Linux, it is enough to just add the selenium jar’s directory to path, if geckodriver is installed globally
 
