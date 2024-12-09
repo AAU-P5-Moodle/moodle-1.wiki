@@ -10,8 +10,8 @@ AAU-P5-Moodle is a 5th Semester mega-project at Aalborg University(AAU).
 4. [Nix and Nix shell](nix-and-nix‐shell)
 5. [Ci‐Pipeline](Ci‐Pipeline)
 6. [Ratchet](ratchet)
-### Project Structure
-1. [Structure Overview](Structure-Overview)
+### LiveQuiz Plugin Structure
+1. [Plugin Overview](Plugin-Overview)
 2. [Pages in the Project](Pages-in-the-Project)
 3. [Database Structure](Database-Structure)
 4. [Mustache Templates](Mustache-Templates)
