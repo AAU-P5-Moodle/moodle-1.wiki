@@ -4,8 +4,7 @@ AAU-P5-Moodle is a 5th Semester mega-project at Aalborg University(AAU).
 
 ## Table of Content
 ### Tech stack
-0. [How to run the repository](nix-and-nix‐shell)
-
+1. [How to run the repository](nix-and-nix‐shell)
 2. [How does the Ci‐Pipeline work](Ci‐Pipeline)
 3. [Ratchet (for websockets)](ratchet)
 
@@ -24,7 +23,7 @@ AAU-P5-Moodle is a 5th Semester mega-project at Aalborg University(AAU).
 3. [Database Structure](Database)
 4. [Mustache Templates](Mustache-Templates)
 5. [Webservice](Webservice)
-7. [Structure FAQ](Structure-FAQ)
+
 ### Usability
 1. [User Stories](User-Stories)
 2. [UI Sketches](UI-Sketches)
