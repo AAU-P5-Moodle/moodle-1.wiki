@@ -18,12 +18,12 @@ Include from context: without HTML escaping:
 Show if has data: 
 ```bash
 {{#hasdata}} 
-    //some HTML shown if variable is set
+    "some HTML shown if variable is set"
 {{/hasdata}}
 ```
 Iterate over list:
 ```bash
 {{#listdata}} 
-    //some HTML shown for every list item
+    "some HTML shown for every list item"
 {{/listdata}}
 ```
