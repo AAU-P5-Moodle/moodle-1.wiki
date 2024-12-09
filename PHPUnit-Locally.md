@@ -19,16 +19,19 @@ Alternativ guide: <https://moodledev.io/general/development/tools/phpunit> ←us
   - Eksekver følgende afhængigt af om Mac/Windows:
 
 Mac:
-
-- - - composer require --dev phpunit/phpunit
+```
+composer require --dev phpunit/phpunit
+```
 
 Windows:
-
-- - - php composer require --dev phpunit/phpunit
+```
+php composer require --dev phpunit/phpunit
+```
 
 eller
-
-- - - composer require --dev phpunit/phpunit  
+```
+composer require --dev phpunit/phpunit  
+```
 
 - Det var nødvendigt for os at ændre flere ting i konfigurationsfilen for PHP (php.ini) før vi kunne gå videre.
 - Disse ændringer gøres som følgende
