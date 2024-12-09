@@ -1,6 +1,6 @@
 # Using Mustache in Moodle
-Mustache is used to display most of the HTML in Moodle.
-Mustache templates allow you to write HTML as normal. <br>
+Mustache is used to display most of the HTML in Moodle.<br>
+Mustache templates allow you to write HTML as normal.
 
 Mustache templates are reusable, such that the same template can be imported into other templates. <br>
 The templates can include variables from the context which is delivered by Moodles PHP files, in our case these files are the files in the classes/output directory. (See how these ties together in: [Pages in the Project](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Pages-in-the-project)).
