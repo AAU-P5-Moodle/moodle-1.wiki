@@ -120,7 +120,8 @@ Thus the only thing to edit is the method name and the corresponding arguments.
 
 ## amd/src/JS_file_that_calls_php_function.js
 This is the file that will call the function in PHP, it is important to import the function from repository.js.<br>
-Once the function is imported it can be called like any other asynchronous function in Javascript, here an example:
+Once the function is imported it can be called like any other asynchronous function in Javascript.<br>
+Here is an example of the save_question service being called:
 ```bash
  saveQuestion(savedQuestion, lecturerId, quizId).then((questions) => {
         rerenderSavedQuestionsList(questions, updateEventListeners); // Re-render saved questions list.
