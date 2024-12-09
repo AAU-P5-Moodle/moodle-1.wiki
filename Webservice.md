@@ -13,9 +13,9 @@ These files are:
 The services.php file is the file that defines what functions that the PHP should allow to be called by the Javascript.<br>
 In this file there is a list of functions that is defined, here is an example of a function:
 ```bash
-'mod_livequiz_submit_quiz' => [
-        'classname'   => 'mod_livequiz\external\submit_quiz',
-        'description' => 'Record user participation and answers in a livequiz.',
+'mod_livequiz_save_question' => [
+        'classname'   => 'mod_livequiz\external\save_question',
+        'description' => 'Save a question.',
         'type'        => 'write',
         'ajax'        => true,
         'services'    => [MOODLE_OFFICIAL_MOBILE_SERVICE],
@@ -30,21 +30,28 @@ We only need to edit the classname and the description. Here it is important tha
 The repository.js file is where the Javascript defines the PHP functions that can be called.<br>
 Here is an example of a function definition:
 ```bash
-export const submitQuiz = async(quizid, studentid, resultsurl) => fetchMany([
+export const saveQuestion = (question, lecturerid, quizid) => fetchMany([
     {
-        methodname: 'mod_livequiz_submit_quiz',
+        methodname: 'mod_livequiz_save_question',
         args: {
-            quizid,
-            studentid,
-            resultsurl
+            question,
+            lecturerid,
+            quizid
         },
     }
 ])[0];
 ```
-It is important that the methodname is correct, such that it will consist of the module name in this case mod_livequiz_ and the name of the class in this case submit_quiz.<br>
+It is important that the methodname is correct, such that it will consist of the module name in this case mod_livequiz_ and the name of the class in this case save_question.<br>
 Thus the only thing to edit is the method name and the corresponding arguments.
 
 ### amd/src/JS_file_that_calls_php_function.js
-
-
+This is the file that will call the function in PHP, it is important to import the function from repository.js.<br>
+Once the function is imported it can be called like any other asynchronous function in Javascript, here an example:
+```bash
+ saveQuestion(savedQuestion, lecturerId, quizId).then((questions) => {
+        rerenderSavedQuestionsList(questions, updateEventListeners); // Re-render saved questions list.
+        rerenderTakeQuizButton(takeQuizUrl, true); // Re-render take quiz button.
+    })
+    .catch((error) => window.console.log(error));
+```
 
