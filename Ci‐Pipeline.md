@@ -1,11 +1,3 @@
 # Moodle Ci-Pipeline
 
-The official moodle docs suggest setting up a workflow for testing code and for making sure the code adheres to Moodles coding standards.
-
-## PHP_Codesniffer
-
-*PHP_Codesniffer* is a set of two scripts, one for finding coding standard violations and one for fixing minor violations.
-
-## BeHat
-
-## PHPUnit
+The way this works is that we take big parts of the default.nix file and run them in github actions. This is to make sure all the code actually works and does not break anything. Look at the "/.github/workflows" to view the individual actions we have.
