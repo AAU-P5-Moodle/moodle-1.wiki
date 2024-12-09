@@ -30,7 +30,7 @@ This is the class that will be called when calling from the Javascript.<br>
 This class **must** have three methods: execute, execute_parameters, and execute_returns.
 ### execute
 This is the method that will be called from the Javascript, this is where the logic should be placed. (One can make other methods within the class to call)<br>
-Here is an example of a execute method, that also calls a private static function of the class:
+Here is an example of the execute method of the save_question class, that also calls a private static function of the class:
 ```bash
 public static function execute(array $questiondata, int $lecturerid, int $quizid): array {
         self::validate_parameters(self::execute_parameters(), [
@@ -60,13 +60,45 @@ public static function execute(array $questiondata, int $lecturerid, int $quizid
         }
     }
 ```
+The first thing that the execute method should do is call the execute_parameters method, which will verify that the arguments are of the correct type.
 
-
-```bash
-```
 ### execute_parameters
-### execute_returns
+This method will check that the arguments are of the correct type.<br>
+See the documentation for a more thorough walkthrough: [execute_parameters](https://moodledev.io/docs/4.5/apis/subsystems/external/writing-a-service#defining-parameters)
+Here an example from the save_question class:
+```bash
+public static function execute_parameters(): external_function_parameters {
+        return new external_function_parameters([
+            'question' => new external_single_structure([
+                'id' => new external_value(PARAM_INT, 'ID'),
+                'title' => new external_value(PARAM_TEXT, 'Title'),
+                'description' => new external_value(PARAM_TEXT, 'Description of Question'),
+                'explanation' => new external_value(PARAM_TEXT, 'Explanation of Question'),
+                'type' => new external_value(PARAM_INT, "Type of the question as integer"),
+                'answers' => new external_multiple_structure(
+                    new external_single_structure([
+                        'description' => new external_value(PARAM_TEXT, 'Description of Answer'),
+                        'correct' => new external_value(PARAM_BOOL, 'Correctness of Answer'),
+                        'explanation' => new external_value(PARAM_TEXT, 'Explanation of Answer'),
+                     ]),
+                    'Answers'
+                ),
+            ]),
+            'lecturerid' => new external_value(PARAM_INT, 'Lecturer ID'),
+            'quizid' => new external_value(PARAM_INT, 'Quiz ID'),
+        ]);
+    }
+```
 
+### execute_returns
+The execute_returns method defines the return type of the method.<br>
+The definition is done the same way as with execute_parameters see [Link to execute_returns](https://moodledev.io/docs/4.5/apis/subsystems/external/writing-a-service#execute_returns)
+Here is an example from the save_question class, here a helper class have been created as the question structure is used in multiple services:
+```bash
+public static function execute_returns(): external_multiple_structure {
+        return new external_multiple_structure(data_structure_helper::get_question_structure(), 'List of questions');
+    }
+```
 
 ## amd/src/repository.js
 The repository.js file is where the Javascript defines the PHP functions that can be called.<br>
