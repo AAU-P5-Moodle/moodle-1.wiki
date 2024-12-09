@@ -4,6 +4,7 @@ AAU-P5-Moodle is a 5th Semester mega-project at Aalborg University(AAU).
 
 ## Table of Content
 ### Techstack
+0. [How to run the repository (easy method)](nix-and-nix‐shell)
 1. [Database](Database)
 2. [PHPUnit Locally](PHPUnit-Locally)
 3. [Behat Locally](Behat-Locally)
