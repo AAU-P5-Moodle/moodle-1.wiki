@@ -10,7 +10,7 @@ AAU-P5-Moodle is a 5th Semester mega-project at Aalborg University(AAU).
 
 
 
-#### windows only techstack (not recommended unless you refuse to use WSL)
+#### windows only techstack (not recommended unless you do not use WSL)
 4. [How to run it on windows](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Moodle-Readme)
 5. [Tech Stack versions](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Required-versions)
 6. [PHPUnit Locally](PHPUnit-Locally)
