@@ -17,7 +17,7 @@
 - [Pages in the Project](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Pages-in-the-project)
 - [Database Structure](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Database-Structure)
 - [Mustache Templates](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Mustache-Templates)
-  - [Most Used Syntax in Project](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Mustache-Templates#most-used-syntax-in-the-project)
+  - [Most used syntax in project](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Mustache-Templates#most-used-syntax-in-the-project)
 - [Webservice](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Webservice)
 - [Tests](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Tests)
 - [Structure FAQ](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Structure-FAQ)
