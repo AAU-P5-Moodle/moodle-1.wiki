@@ -10,7 +10,8 @@ These files are:
 - **amd/src/JS_file_that_calls_php_function.js (create/edit)**
 
 ### db/services.php
-The services.php file is the file that defines what functions that the PHP should allow to be called by the Javascript.
+The services.php file is the file that defines what functions that the PHP should allow to be called by the Javascript.<br>
+In this file there is a list of functions that is defined, here is an example of a function:
 ```bash
 'mod_livequiz_submit_quiz' => [
         'classname'   => 'mod_livequiz\external\submit_quiz',
