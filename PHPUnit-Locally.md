@@ -49,9 +49,7 @@ composer require --dev phpunit/phpunit
     - - Download CA certifiat her: <https://curl.se/docs/caextract.html>
         - Læg den downloaded cacert.pem et sted du kan finde den. Vi lagde den i ssl-mappen i vores php-mappe:  
                 "C:\\php-8.3.11-Win32-vs16-x64\\extras\\ssl\\cacert.pem"
-        - I php.ini, erstattes “;curl.cainfo =” med
-
-“curl.cainfo = "C:\\php\\extras\\ssl\\cacert.pem””
+        - I php.ini, erstattes `;curl.cainfo =` med `curl.cainfo = "C:\\php\\extras\\ssl\\cacert.pem”`
 
 - Sæt max_input_vars til 5000:
   - Søg efter max_input_vars i php.ini
