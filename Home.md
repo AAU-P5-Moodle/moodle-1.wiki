@@ -4,15 +4,17 @@ AAU-P5-Moodle is a 5th Semester mega-project at Aalborg University(AAU).
 
 ## Table of Content
 ### Tech stack
-0. [How to run the repository (easy method)](nix-and-nix‐shell)
+0. [How to run the repository](nix-and-nix‐shell)
 1. [Database](Database)
-2. [PHPUnit Locally](PHPUnit-Locally)
-3. [Behat Locally](Behat-Locally)
-4. [Nix and Nix shell](nix-and-nix‐shell)
 5. [Ci‐Pipeline](Ci‐Pipeline)
 6. [Ratchet](ratchet)
 7. [Moodle Readme](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Moodle-Readme)
 8. [Tech Stack versions](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Required-versions)
+
+#### windows only techstack (not recommended unless you refuse to use WSL)
+2. [PHPUnit Locally](PHPUnit-Locally)
+3. [Behat Locally](Behat-Locally)
+
 ### LiveQuiz Plugin Structure
 1. [Plugin Overview](Plugin-Overview)
 2. [Pages in the Project](Pages-in-the-Project)
