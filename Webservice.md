@@ -8,3 +8,15 @@ These files are:
 - **classes/external/name_of_class.php (create)**
 - **amd/src/repository.js (edit)**
 - **amd/src/JS_file_that_calls_php_function.js (create/edit)**
+
+### db/services.php
+The services.php file is the file that defines what functions that the PHP should allow to be called by the Javascript.
+```bash
+'mod_livequiz_submit_quiz' => [
+        'classname'   => 'mod_livequiz\external\submit_quiz',
+        'description' => 'Record user participation and answers in a livequiz.',
+        'type'        => 'write',
+        'ajax'        => true,
+        'services'    => [MOODLE_OFFICIAL_MOBILE_SERVICE],
+    ],
+```
