@@ -64,3 +64,6 @@ Then `gruntit` can run as described above.
 
 ### macOS
 - macOS cannot run `beit` as no browser is on nix store for mac
+
+
+### Contact `DeeKahy` on discord if you really cant figure it out. (please i dont want to be spammed)
