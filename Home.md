@@ -20,7 +20,7 @@ AAU-P5-Moodle is a 5th Semester mega-project at Aalborg University(AAU).
 ### LiveQuiz Plugin Structure
 1. [Plugin Overview](Plugin-Overview)
 2. [Pages in the Project](Pages-in-the-Project)
-3. [Database Structure](Database)
+3. [Database Structure](Database-structure)
 4. [Mustache Templates](Mustache-Templates)
 5. [Webservice](Webservice)
 
