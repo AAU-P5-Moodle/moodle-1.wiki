@@ -1,13 +1,23 @@
 Conducted on 05-12-2024
-This usability test will be used as validation of current work. The usability test is conducted by the PO's on a stakeholder. 
+The usability test is conducted by the PO's on a stakeholder. 
 
 Note that usability test recording can be found here: https://drive.google.com/drive/folders/1icFLrpaQjwopBX6UMsvdK8hAhIZS3a6e?usp=drive_link
 
+# Theory
+Source: 
+1. Rubin & Chisnell - Handbook of Usability Testing chapter 3 (https://www.moodle.aau.dk/pluginfile.php/2863481/course/section/607134/Rubin-cp-3.pdf)
+2. Rubin & Chisnell - Handbook of Usability Testing chapter 5(chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://www.moodle.aau.dk/pluginfile.php/2863481/course/section/607134/Rubin-cp-5.pdf)
+
+Validation testing, conducted late in the development cycle, assesses product usability against benchmarks or confirms the resolution of earlier issues. It aims to ensure that the product meets established usability standards, such as performance and preference criteria, before release.
+
+A crucial objective of validation testing is to evaluate how all product components work together in an end-to-end study. This helps identify potential integration issues before release.
+
+Finally, validation testing acts as a form of "disaster insurance." By identifying major flaws late in the development cycle, companies can take proactive measures to address them, reducing the risk of product recalls or negative public relations.
 
 
 # Tools:
 Recording software:
-- OBS
+- OBS (recording software)
 - Mouse
 - Microphone
 
@@ -24,13 +34,11 @@ Recording software:
 - Take the quiz and answer correctly
 - Take the quiz again and answer partially correct
 
-
 # Post-Test Questions:
 - Any input to creating a quiz
 - How was creating, editing, and deleting a question?
 - What is your opinion on importing questions.
 - How was the experience on taking a quiz.
-
 
 # Notes:
 The user experience of creating a geography livequiz in Moodle revealed both intuitive aspects and areas for improvement. Initially, the user struggled to locate the 'create livequiz' option, eventually finding it under "my courses." 
