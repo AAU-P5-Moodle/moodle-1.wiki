@@ -10,9 +10,9 @@ If you have WSL2 set up properly, you should now clone the moodle repository or 
 
 ```bash
 cd ~
-git clone (your fork of moodle)
+gh repo clone AAU-P5-Moodle/moodle-1 # Or whatever your repo is called.
 ls 
-cd (the folder name you see above)
+cd moodle-1 # or whatever your folder name is.
 ```
 
 ## Installing Nix
