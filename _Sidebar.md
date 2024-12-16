@@ -26,7 +26,6 @@
   - [JS repository definition](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Webservice#amdsrcrepositoryjs)
   - [JS file calling service](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Webservice#amdsrcjs_file_that_calls_php_functionjs)
 - [Tests](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Tests)
-- [Structure FAQ](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Structure-FAQ)
 ---
 
 ### Usability
