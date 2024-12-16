@@ -1,4 +1,4 @@
-### Techstack
+### Tech Stack
 - [Database](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Database)
 - [PHPUnit Locally](https://github.com/AAU-P5-Moodle/moodle-1/wiki/PHPUnit-Locally)
 - [Behat Locally](https://github.com/AAU-P5-Moodle/moodle-1/wiki/Behat-Locally)
