@@ -1,4 +1,4 @@
-Lecturers
+# User Stories for Lecturers
 README: 
 The user stories of lecturers are divided into the themes “Prepare Quiz” and “Conduct Quiz”.
 New lecturer user stories added in sprint 2 are marked with underline
@@ -107,7 +107,7 @@ As a lecturer, I want all results of the quiz, comprising results from the class
 As a lecturer, I want the Quiz to be available to students for personal retakes through the course, such that students can work with the quiz in their own time and in preparation for the exam. 
 
 
-# Students
+# User Stories for Students
 **README**: The user stories of students are divided into the themes “Participate in Quiz” and “Interact with Quiz after its Conduction”. The themes were divided into features before specifying the features into user stories.
 ## Participate in quiz
 
