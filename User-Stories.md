@@ -61,8 +61,8 @@ As a lecturer, I can choose between different background tracks for quizzes, suc
 
 ### Easy Quiz Preparation
 As a lecturer, I can intuitively, and in a few steps, prepare a quiz, such that using quizzes in my teaching doesn’t require much extra time and effort.
-Conduct Quiz
-Starting Quiz
+## Conduct Quiz
+### Starting Quiz
 As a lecturer, I can allow access to a quiz at any point during my lecture without prior scheduling, so that I can start quizzes when it is appropriate.
 
 ### Trigger Next Question
@@ -95,8 +95,8 @@ As a lecturer, I can choose to generate anonymous names for each participant, su
 ### Easy Quiz Conduction
 As a lecturer, I can intuitively, and in a few steps, conduct quizzes, such that students are not kept waiting during lectures due to quiz initiation or technical issues.
 
-### Interaction with quiz after conduction
-Processing Results
+## Interaction with quiz after conduction
+### Processing Results
 As a lecturer, I want to be able to extract and store quiz data on my device, so that I can do my own data analysis.
 
 ### Automatic Availability of Results
@@ -107,14 +107,13 @@ As a lecturer, I want all results of the quiz, comprising results from the class
 As a lecturer, I want the Quiz to be available to students for personal retakes through the course, such that students can work with the quiz in their own time and in preparation for the exam. 
 
 
-
-## Students
-README: The user stories of students are divided into the themes “Participate in Quiz” and “Interact with Quiz after its Conduction”. The themes were divided into features before specifying the features into user stories.
-Participate in quiz
+# Students
+**README**: The user stories of students are divided into the themes “Participate in Quiz” and “Interact with Quiz after its Conduction”. The themes were divided into features before specifying the features into user stories.
+## Participate in quiz
 
 ### Connect to Quiz
 As a student, I can easily connect to the quiz via my laptop, tablet, or phone, so that I can get started quickly.
-Read and Answer Question
+## Read and Answer Question
 
 ### Read Question
 As a student, I want the question text, options and math to be displayed in a large suitable format on the projector-screen, so I can easily read them without difficulties.
@@ -140,7 +139,6 @@ As a student, I can quickly get a response on my device showing what I have answ
 ### Feedback
 As a student, I know if I answered the question correctly immediately after everyone has answered or the time has run out, such that I can evaluate my performance during the quiz.
 
-
 ### Get Points
 As a student, I can get points for answering correctly, such that the prospect of doing well motivates me to learn about the subject and to participate.
 
@@ -152,7 +150,8 @@ As a student, I want the quiz to play music while answering to make the experien
 
 ### Change Music
 As a student, I want the lecturer to not use the same background music for each quiz, such that I don’t get annoyed listening to the same music each time I participate in a quiz.
-### View Results
+
+## View Results
 ### Statistics
 As a student, I can see data about the quiz results of the whole class such that I can get an insight into what my fellow students have answered.
 
@@ -165,20 +164,21 @@ As a student, It’s important for me that the results and leaderboard are anony
 ### Get Explanation
 As a student, I want the lecturer to explain the solution for the difficult questions, so that I can learn how to solve them.  
 
-Interact with Quiz after its Conduction
-Navigate to Previously Conducted Quizzes 
-Navigate to Previously Conducted Quizzes 
+## Interact with Quiz after its Conduction
+
+### Navigate to Previously Conducted Quizzes 
 As a student, I can at any point navigate to quizzes previously conducted in my courses, such that I can view previous results or retake the quiz. 
-View results from previous conduction
+
+## View results from previous conduction
 
 ### Review Answers
 As a student, I want to have the ability to review my answers to a given quiz, such that I can recall how I answered the quiz.
 
 ### Explanations
-As a student, I want to see explanations for the solutions to the questions after I have submitted my answers, so that I can improve my understanding of 
-the material.
+As a student, I want to see explanations for the solutions to the questions after I have submitted my answers, so that I can improve my understanding of the material.
 
 
-### Retake quiz
+## Retake quiz
+### Retake Quiz
 As a student, I want to have the ability to retake the quiz at any time after the lecture such that I can practice outside class.
 
