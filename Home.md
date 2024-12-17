@@ -1,6 +1,6 @@
 # Welcome to the AAU-P5-Moodle, moodle-1 wiki!
 
-AAU-P5-Moodle is a 5th Semester mega-project at Aalborg University(AAU).
+AAU-P5-Moodle is a 5th Semester mega-project at Aalborg University(AAU). Please feel free to make the Wiki page better for everyone!
 
 ## Table of Content
 ### Tech stack
