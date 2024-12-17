@@ -1,5 +1,5 @@
 # Tech Stack
-_These versions are the ones that were previously demonstrated to work._
+_These versions were previously demonstrated to work._
 
 - **Moodle**: Version 4.x
 - **PHP**: Version 8.1 or higher
