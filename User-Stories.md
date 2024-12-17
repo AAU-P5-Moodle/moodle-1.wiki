@@ -1,8 +1,7 @@
 # User Stories for Lecturers
 **README**: 
 The user stories of lecturers are divided into the themes “Prepare Quiz” and “Conduct Quiz”.
-New lecturer user stories added in sprint 2 are marked with underline
-Prepare Quiz
+## Prepare Quiz
 
 ### Create Quiz
 As a lecturer, I can easily create a new quiz and include it in a course such that I limit the time overhead when preparing lectures. 
